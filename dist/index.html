@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)
+          t = "dark";
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <title>Jennifer Tan's Portfolio</title>
+    <link rel="icon" href="/assets/favicon-Iw1sFErG.ico" />
+    <meta
+      name="description"
+      content="Jennifer, a computer science student and developer based in Toronto."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400&family=Syne:wght@400&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-_Lldln66.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BO0KI4RV.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
