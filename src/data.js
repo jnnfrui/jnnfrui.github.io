@@ -126,6 +126,7 @@ export const projects = [
     description:
       "A choice-based interactive fiction about victim-blaming in gender-based crime cases and the illusion of victim “control”.",
     tags: ["Twine", "Interactive fiction"],
+    link: "https://github.com/jnnfrui/home-sweet-home",
   },
   {
     title: "Toronto Art Spaces",
