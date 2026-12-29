@@ -189,7 +189,7 @@ export default function Projects() {
   return (
     <section className="page page-wide">
       <Heading
-        small="things i have made!!"
+        small=""
         title="projects"
         sub="click on any of the cards for external links (if available)"
       />

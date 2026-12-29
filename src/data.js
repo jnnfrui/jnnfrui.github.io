@@ -7,10 +7,10 @@ export const profile = {
   email: "jenniferzhutan@gmail.com",
   github: "https://github.com/jnnfrui",
   linkedin: "https://www.linkedin.com/in/jnnfrtn",
-  photo: "assets/profile.jpg",
-  resume: "assets/resume.pdf",
+  photo: "assets/images/profile.jpg",
+  resume: "assets/images/resume.pdf",
 };
-export const defaultImage = "assets/default.png";
+export const defaultImage = "assets/images/default.png";
 export const defaultImageCredit =
   "Picture of a gift created by my friend Blessy :)";
 
@@ -53,7 +53,7 @@ export const projects = [
       "An interactive story built from the Winter Family Fonds at the U of T Archives, following a family’s 1970s sabbatical through Joan Elizabeth Winter’s diary entries.",
     tags: ["ArcGIS StoryMaps", "Archival research"],
     link: "https://storymaps.arcgis.com/stories/cec102fe327b440e9c6b6807b5016f90/",
-    image: "assets/Retracing_the_winters.png",
+    image: "assets/images/Retracing_the_winters.png",
     imageAlt: "Page 23-24 of Joan Winter's Travel Diary 1975-77",
     imageCredit:
       "Image source: University of Toronto Archives & Records Management Services ",
@@ -78,7 +78,7 @@ export const projects = [
       "A full-stack loyalty rewards program with user and data management, prototyped in Figma and built with a team of three.",
     tags: ["React.js", "Figma", "API"],
     link: "https://github.com/jnnfrui/reedema",
-    image: "assets/Redeema-interface.png",
+    image: "assets/images/Redeema-interface.png",
     imageAlt: "Interface of User Management page of Redeema",
     imageCredit: "Image source: Screenshot from project",
   },
@@ -90,7 +90,7 @@ export const projects = [
     description:
       "Low- and high-fidelity prototypes for a second-hand electronics platform created within a team of 6 that connects people with repair shops, shaped by surveys of target users.",
     tags: ["Figma", "User research"],
-    image: "assets/Repair2go.png",
+    image: "assets/images/Repair2go.png",
     imageAlt: "Interface of Checkout page of Repair2Go",
     imageCredit:
       "Image source: Screenshot from high fidelity prototype created by group members collaboratively.",
@@ -103,7 +103,7 @@ export const projects = [
     description:
       "A geospatial digital archive documenting sites of LGBTQ resistance in the United States, built from primary and secondary sources.",
     tags: ["Omeka Neatline", "Oral Histories", "Metadata"],
-    image: "assets/Stonewall-2012.jpg",
+    image: "assets/images/Stonewall-2012.jpg",
     imageAlt: "Image of the Stonewall Inn in 2012",
     imageCredit:
       "Image source: Daniel Case, CC BY-SA 3.0, via Wikimedia Commons",
@@ -137,7 +137,7 @@ export const projects = [
       "An interactive StoryMap of independent and community art spaces across Toronto, informed by interviews with local art students.",
     tags: ["ArcGIS StoryMaps", "Interviews"],
     link: "https://storymaps.arcgis.com/stories/612b788638864dd3a9848c403ddc824e",
-    image: "assets/Toronto.png",
+    image: "assets/images/Toronto.png",
     imageCredit: "CC BY-SA 4.0 Aaron Davis via Wikimedia Commons",
   },
   {
@@ -147,7 +147,7 @@ export const projects = [
     dates: "Sept 2023 – Nov 2023",
     description:
       "A Sudoku-inspired game that uses REST APIs to create a competitive board that plays against you.",
-    image: "assets/smart sudoku.png",
+    image: "assets/images/smart sudoku.png",
     imageCredit: "Interface programmed and designed by team members.",
     tags: ["Java", "REST APIs", "Git"],
     link: "https://github.com/jnnfrui/SmartSudoku",
@@ -161,7 +161,7 @@ export const projects = [
       "An educational app that teaches STEM subjects to young students and highlights the contributions of women in STEM.",
     tags: ["React Native", "Git"],
     link: "https://github.com/jnnfrui/HelloUniverse",
-    image: "assets/hello-universe.png",
+    image: "assets/images/hello-universe.png",
     imageCredit:
       "Design of App Proposal with avatar designed by Jennifer Tan and UI Design by Emily Kim",
   },

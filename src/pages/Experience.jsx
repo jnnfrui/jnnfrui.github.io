@@ -4,7 +4,7 @@ import { experience } from "../data.js";
 export default function Experience() {
   return (
     <section className="page page-wide">
-      <Heading small="below is a timeline of my current" title="experience" />
+      <Heading small="" title="experience" />
 
       <ol className="timeline">
         {experience.map((e) => (
