@@ -9,8 +9,8 @@
   color-scheme: light;
   --nav-height: 4.5rem;
   cursor: none;
-  --font-body: "Outfit", system-ui, sans-serif;
-  --font-card: "Syne", "Outfit", sans-serif;
+  --font-body: "Instrument Serif", serif;
+  --font-card: "Instrument Serif", serif;
 }
 
 :root[data-theme="dark"] {

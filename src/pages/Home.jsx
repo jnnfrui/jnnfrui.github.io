@@ -1,5 +1,4 @@
 import Heading from "./Heading.jsx";
-import { profile } from "../data.js";
 
 function greeting() {
   const h = new Date().getHours();
@@ -14,8 +13,8 @@ export default function Home() {
       <div className="hero-inner">
         <Heading
           small={`${greeting()} my name is`}
-          title={profile.name}
-          sub={`${profile.tagline} ${profile.kaomoji}`}
+          title={"jennifer"}
+          sub={`a computer science and digital humanities student and developer based in toronto ੧(｡•ᴗ•｡)੭`}
         />
         <a className="hero-button" href="#about">
           get to know me

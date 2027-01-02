@@ -64,8 +64,8 @@ export const projects = [
     start: "2026-09",
     dates: "Sept 2026 – Apr 2027 (ongoing)",
     description:
-      "A prototype to help pediatric cancer patients get through radiation therapy with less need for general anesthesia, grounded in research on its psychological effects.",
-    tags: ["Research", "Prototyping"],
+      "A computer vision-based prototype to help pediatric cancer patients practice radiation therapy with less need for general anesthesia, based on research on its psychological effects. Currently in prototyping process.",
+    tags: ["Research", "Prototyping", "React.js", "Python", "OpenCV"],
     image: defaultImage,
     imageCredit: defaultImageCredit,
   },
@@ -75,8 +75,8 @@ export const projects = [
     start: "2025-09",
     dates: "Sept 2025 – Nov 2025",
     description:
-      "A full-stack loyalty rewards program with user and data management, prototyped in Figma and built with a team of three.",
-    tags: ["React.js", "Figma", "API"],
+      "A full-stack loyalty rewards program with user and data management, prototyped in Figma and built with a team of three for CSC309: Intro to Web Development.",
+    tags: ["React.js", "Figma", "API", "Databases"],
     link: "https://github.com/jnnfrui/reedema",
     image: "assets/images/Redeema-interface.png",
     imageAlt: "Interface of User Management page of Redeema",
@@ -88,8 +88,8 @@ export const projects = [
     start: "2025-01",
     dates: "Jan 2025 – Apr 2025",
     description:
-      "Low- and high-fidelity prototypes for a second-hand electronics platform created within a team of 6 that connects people with repair shops, shaped by surveys of target users.",
-    tags: ["Figma", "User research"],
+      "Low- and high-fidelity prototypes for a second-hand electronics platform created within a team of 6 that connects people with repair shops for CSC318: The Design of Interactive Computational Media",
+    tags: ["Figma", "User research", "Prototyping"],
     image: "assets/images/Repair2go.png",
     imageAlt: "Interface of Checkout page of Repair2Go",
     imageCredit:
@@ -101,7 +101,7 @@ export const projects = [
     start: "2025-03",
     dates: "March 2025",
     description:
-      "A geospatial digital archive documenting sites of LGBTQ resistance in the United States, built from primary and secondary sources.",
+      "A geospatial digital archive documenting sites of LGBTQ resistance in the United States, built from primary and secondary sources such as the Internet Archive.",
     tags: ["Omeka Neatline", "Oral Histories", "Metadata"],
     image: "assets/images/Stonewall-2012.jpg",
     imageAlt: "Image of the Stonewall Inn in 2012",
@@ -125,7 +125,7 @@ export const projects = [
     dates: "Jan 2025",
     description:
       "A choice-based interactive fiction about victim-blaming in gender-based crime cases and the illusion of victim “control”.",
-    tags: ["Twine", "Interactive fiction"],
+    tags: ["Twine", "Interactive fiction", "HTML"],
     link: "https://github.com/jnnfrui/home-sweet-home",
   },
   {
@@ -135,7 +135,7 @@ export const projects = [
     dates: "Sept 2024 – Dec 2024",
     description:
       "An interactive StoryMap of independent and community art spaces across Toronto, informed by interviews with local art students.",
-    tags: ["ArcGIS StoryMaps", "Interviews"],
+    tags: ["ArcGIS StoryMaps", "Metadata"],
     link: "https://storymaps.arcgis.com/stories/612b788638864dd3a9848c403ddc824e",
     image: "assets/images/Toronto.png",
     imageCredit: "CC BY-SA 4.0 Aaron Davis via Wikimedia Commons",
@@ -146,7 +146,7 @@ export const projects = [
     start: "2023-09",
     dates: "Sept 2023 – Nov 2023",
     description:
-      "A Sudoku-inspired game that uses REST APIs to create a competitive board that plays against you.",
+      "A Sudoku-inspired game that uses REST APIs to create a competitive board that plays against you, created for CSC207: Intro to Software Design.",
     image: "assets/images/smart sudoku.png",
     imageCredit: "Interface programmed and designed by team members.",
     tags: ["Java", "REST APIs", "Git"],
@@ -173,15 +173,15 @@ export const experience = [
     company: "University Health Network, Toronto",
     dates: "Sept 2026 – Present",
     summary:
-      "Building and maintaining full-stack web apps, with a focus on managing site data and accessibility.",
-    tags: ["WordPress"],
+      "Building and maintaining full-stack web apps, with a focus on managing site data and accessibility for Kidney Health and Research Education Group.",
+    tags: ["WordPress", "PHP", "User Experience Design"],
   },
   {
     role: "Junior Software Engineer Co-op",
     company: "Government of Canada, Toronto",
     dates: "May 2025 – Apr 2026",
     summary:
-      "Built full-stack apps and an automated form-filling platform for modernizing radar operations. Earned the NAMD Impact Award.",
+      "Built full-stack apps and an automated form-filling platform for modernizing radar operations; earned the NAMD Impact Award for accomplishments.",
     tags: [
       "React.js",
       "Vite",
@@ -197,7 +197,7 @@ export const experience = [
     company: "UofT Web Dev, Toronto",
     dates: "Sept 2024 – Apr 2025",
     summary:
-      "Led workshops for 50–70 participants on building data-driven web apps.",
+      "Led and designed workshops for 50–70 participants on building data-driven web apps for various text stacks.",
     tags: ["React.js", "Next.js", "JavaScript", "HTML/CSS"],
   },
   {
@@ -205,7 +205,7 @@ export const experience = [
     company: "WizRobotics, Richmond Hill",
     dates: "May 2024 – Aug 2024",
     summary:
-      "Built a lesson creation website with a micro front-end architecture and led a team of two developers.",
+      "Built a lesson creation website with a micro front-end architecture and led a team of two developers to create educational software.",
     tags: ["React.js", "Qiankun", "Express.js", "Axios", "Django"],
   },
   {
@@ -213,7 +213,7 @@ export const experience = [
     company: "Canadian World Education, Richmond Hill",
     dates: "June 2023 – Aug 2023",
     summary:
-      "Built interactive lessons that visualize student progress and engagement.",
+      "Built interactive lessons that visualize student progress and engagement using React.js.",
     tags: ["React.js"],
   },
   {
@@ -221,7 +221,7 @@ export const experience = [
     company: "Wiz Robotics, Richmond Hill",
     dates: "Sept 2021 – Aug 2024",
     summary:
-      "Taught Arduino, Java and Python, and redesigned the teacher onboarding system.",
+      "Taught Arduino, Java and Python, and redesigned the teacher onboarding system, while also managing teachers during weekly scrum meetings.",
     tags: ["Arduino", "Python", "Java"],
   },
 ];

@@ -54,7 +54,7 @@ function ProfileLinks() {
 export default function About() {
   return (
     <section className="page page-wide">
-      <Heading small="a little bit about" title="who i am..." />
+      <Heading small="" title="who am i?" />
       <div className={profile.photo ? "about-grid has-photo" : "about-grid"}>
         <div className="prose">
           {about.map((p, i) => (
